@@ -1,0 +1,14 @@
+{
+  "name": "flex-backend",
+  "script": "dist/app.js",
+  "instances": 1,
+  "exec_mode": "cluster",
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": 3001
+  },
+  "error_file": "/opt/flex-backend/logs/err.log",
+  "out_file": "/opt/flex-backend/logs/out.log",
+  "log_file": "/opt/flex-backend/logs/combined.log",
+  "time": true
+}

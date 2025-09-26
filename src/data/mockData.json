@@ -1,0 +1,205 @@
+{
+    "status": "success",
+    "result": [
+      { 
+        "id": 7453,
+        "listingId": "155615",
+        "type": "host-to-guest",
+        "status": "published",
+        "rating": 7,
+        "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 10
+          },
+          {
+            "category": "communication",
+            "rating": 10
+          },
+          {
+            "category": "respect_house_rules",
+            "rating": 10
+          }
+        ],
+        "submittedAt": "2020-08-21 22:45:14",
+        "guestName": "Shane Finkelstein",
+        "listingName": "The Peckham Apartments"
+      },
+      {
+        "id": 7454,
+        "listingId": "155615",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 9,
+        "publicReview": "The apartment exceeded all our expectations. Spotlessly clean, beautifully decorated, and in a fantastic location close to city center.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 10
+          },
+          {
+            "category": "communication",
+            "rating": 9
+          },
+          {
+            "category": "location",
+            "rating": 10
+          }
+        ],
+        "submittedAt": "2024-01-21 10:30:14",
+        "guestName": "Sarah Johnson",
+        "listingName": "The Peckham Apartments"
+      },
+      {
+        "id": 7455,
+        "listingId": "155615",
+        "type": "guest-to-host",
+        "status": "pending",
+        "rating": 6,
+        "publicReview": "Good location but had some issues with the heating system.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 8
+          },
+          {
+            "category": "communication",
+            "rating": 4
+          },
+          {
+            "category": "value",
+            "rating": 5
+          }
+        ],
+        "submittedAt": "2024-02-26 16:45:18",
+        "guestName": "David Rodriguez",
+        "listingName": "The Peckham Apartments"
+      },
+      {
+        "id": 7456,
+        "listingId": "155613",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 10,
+        "publicReview": "Absolutely wonderful! Perfect location for both business and leisure travel.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 10
+          },
+          {
+            "category": "communication",
+            "rating": 10
+          },
+          {
+            "category": "location",
+            "rating": 10
+          }
+        ],
+        "submittedAt": "2024-03-13 09:15:42",
+        "guestName": "Emma Thompson",
+        "listingName": "The Bromley Collection"
+      },
+      {
+        "id": 7457,
+        "listingId": "155613",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 8,
+        "publicReview": "Great value for money. The studio was clean and had all the amenities we needed.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 9
+          },
+          {
+            "category": "communication",
+            "rating": 7
+          },
+          {
+            "category": "value",
+            "rating": 9
+          }
+        ],
+        "submittedAt": "2024-03-20 14:22:33",
+        "guestName": "Michael Chen",
+        "listingName": "The Bromley Collection"
+      },
+      {
+        "id": 7458,
+        "listingId": "346994",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 9,
+        "publicReview": "Beautiful villa with amazing views. The pool was fantastic and the host was very responsive.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 9
+          },
+          {
+            "category": "communication",
+            "rating": 10
+          },
+          {
+            "category": "accuracy",
+            "rating": 8
+          }
+        ],
+        "submittedAt": "2024-04-05 11:45:21",
+        "guestName": "Lisa Martinez",
+        "listingName": "The Putney Apart 2"
+      },
+      {
+        "id": 7459,
+        "listingId": "346994",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 7,
+        "publicReview": "Nice property but could use some updates. The location was perfect though.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 6
+          },
+          {
+            "category": "communication",
+            "rating": 8
+          },
+          {
+            "category": "location",
+            "rating": 10
+          }
+        ],
+        "submittedAt": "2024-04-12 16:30:45",
+        "guestName": "Robert Wilson",
+        "listingName": "The Putney Apart 2"
+      },
+      {
+        "id": 7460,
+        "listingId": "346994",
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 10,
+        "publicReview": "Perfect stay! The apartment was exactly as described and the location couldn't be better.",
+        "reviewCategory": [
+          {
+            "category": "cleanliness",
+            "rating": 10
+          },
+          {
+            "category": "communication",
+            "rating": 10
+          },
+          {
+            "category": "check_in",
+            "rating": 10
+          }
+        ],
+        "submittedAt": "2024-05-01 08:15:29",
+        "guestName": "Jennifer Adams",
+        "listingName": "The Putney Apart 2"
+      }
+    ]
+  }

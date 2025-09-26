@@ -1,0 +1,51 @@
+# Elastic Beanstalk ignore file
+# Exclude source TypeScript files and development dependencies
+
+# Development files
+src/
+*.ts
+tsconfig.json
+
+# Node modules (will be installed on server)
+node_modules/
+
+# Development tools
+.env.local
+.env.development
+
+# Testing
+coverage/
+*.test.js
+*.spec.js
+
+# Version control
+.git/
+.gitignore
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build artifacts that aren't needed
+*.map
+
+# Documentation
+README.md
+TECHNICAL_DOCS.md
+
+# Deployment scripts (keep in repo but don't deploy)
+deploy-to-ebs.sh
